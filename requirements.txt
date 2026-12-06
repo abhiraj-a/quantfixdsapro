@@ -1,0 +1,2 @@
+# QUANTFLIX Dependencies (pure stdlib analytics — lightweight for Vercel)
+Flask>=3.0.0
